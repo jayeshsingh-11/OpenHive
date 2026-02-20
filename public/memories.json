@@ -1,0 +1,20 @@
+{
+  "memories": [
+    {
+      "id": "1",
+      "title": "Project Context: OpenCrowl",
+      "type": "Context",
+      "content": "OpenCrowl is an agentic framework designed to help build autonomous agents. It uses a modular architecture with plugins for different capabilities.",
+      "tags": ["architecture", "setup"],
+      "date": "2026-02-20T10:00:00.000Z"
+    },
+    {
+      "id": "2",
+      "title": "User Preference: UI Style",
+      "type": "Preference",
+      "content": "User prefers high contrast dark mode with glassmorphism effects. Avoid light themes.",
+      "tags": ["ui", "config"],
+      "date": "2026-02-19T15:30:00.000Z"
+    }
+  ]
+}

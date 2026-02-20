@@ -1,0 +1,25 @@
+{
+  "events": [
+    {
+      "id": "1",
+      "title": "Daily Backup",
+      "type": "Cron",
+      "date": "2026-02-21T00:00:00.000Z",
+      "status": "Scheduled"
+    },
+    {
+      "id": "2",
+      "title": "Weekly Report Generation",
+      "type": "Cron",
+      "date": "2026-02-23T09:00:00.000Z",
+      "status": "Scheduled"
+    },
+    {
+      "id": "3",
+      "title": "Content Review: AI Video",
+      "type": "Task",
+      "date": "2026-02-20T14:30:00.000Z",
+      "status": "Pending"
+    }
+  ]
+}
